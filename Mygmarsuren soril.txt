@@ -1,0 +1,105 @@
+User@216-1 MINGW64 ~
+$ git clone https://github.com/miigaa-jpg/Miigaa-soril.git
+cd Miigaa-soril
+fatal: destination path 'Miigaa-soril' already exists and is not an empty directory.
+
+User@216-1 MINGW64 ~/Miigaa-soril (main)
+$ echo "# Miigaa-soril Project" > README.md
+git add README.md
+git commit -m "Initial commit: Add README.md"
+git push origin main
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'User@216-1.(none)')
+info: please complete authentication in your browser...
+Everything up-to-date
+
+User@216-1 MINGW64 ~/Miigaa-soril (main)
+$ git checkout -b feature-test
+echo "Git PR туршилт" >> README.md
+git add README.md
+git commit -m "Update README: Add PR test text"
+Switched to a new branch 'feature-test'
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'User@216-1.(none)')
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git comfig --global user.email "Miiganamiga@gmail.com"
+git: 'comfig' is not a git command. See 'git --help'.
+
+The most similar command is
+        config
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git^C
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$  git config --global user.email "Miiganamiga@gmail.com"
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git config --global user.name "Mygmarsuren"
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git checkout -b feature-test
+echo "Git PR туршилт" >> README.md
+git add README.md
+git commit -m "Update README: Add PR test text"
+fatal: a branch named 'feature-test' already exists
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+[feature-test b816960] Update README: Add PR test text
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git push origin feature-test
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 310 bytes | 310.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feature-test' on GitHub by visiting:
+remote:      https://github.com/miigaa-jpg/Miigaa-soril/pull/new/feature-test
+remote:
+To https://github.com/miigaa-jpg/Miigaa-soril.git
+ * [new branch]      feature-test -> feature-test
+
+User@216-1 MINGW64 ~/Miigaa-soril (feature-test)
+$ git checkout main
+git pull origin main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+From https://github.com/miigaa-jpg/Miigaa-soril
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+User@216-1 MINGW64 ~/Miigaa-soril (main)
+$ git log --oneline --graph --all
+* b816960 (origin/feature-test, feature-test) Update README: Add PR test text
+* 9de1c78 (HEAD -> main, origin/main, origin/HEAD) Initial commit
+
+User@216-1 MINGW64 ~/Miigaa-soril (main)
+$
